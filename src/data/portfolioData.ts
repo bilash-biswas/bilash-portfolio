@@ -132,7 +132,7 @@ export const portfolioData: PortfolioData = {
       title: "Medhavi (Cross-Platform Exam Preparation Web & Mobile Platform)",
       category: "EdTech / Cross-Platform SaaS",
       description:
-        "Architected and shipped a cross-platform BCS exam preparation ecosystem (Next.js Web SaaS on Vercel + Flutter Android app) serving 3,550+ admin-verified questions from a 5,400+ curated bank.",
+        "Architected and shipped a cross-platform competitive exam preparation ecosystem (Next.js Web SaaS on Vercel + Flutter Android app) serving 3,550+ admin-verified questions from a 5,400+ curated bank.",
       tech: [
         "Next.js 16",
         "React 19",
@@ -218,6 +218,29 @@ export const portfolioData: PortfolioData = {
       ],
       githubUrl: "https://github.com/bilash-biswas/dockerized-code-judge.git",
       liveUrl: ""
+    },
+    {
+      id: "bcc-typing-test",
+      title: "BCC Typing Speed Test (Bangla & English Exam Simulator)",
+      category: "EdTech / Offline-First Web PWA",
+      description:
+        "Zero-dependency static typing speed evaluator and govt exam simulator engineered to Bangladesh Computer Council (BCC) Net WPM and pass/fail benchmarks with offline PWA support.",
+      tech: [
+        "HTML5",
+        "Tailwind CSS",
+        "Vanilla JavaScript",
+        "Service Worker (PWA)",
+        "Web Audio API",
+        "LocalStorage",
+        "Vercel"
+      ],
+      keyFeats: [
+        "Supports 40 curated literary passages (20 English, 20 Bangla) plus custom text, dual Exam & Word Highlight modes, paste anti-cheat protection, and a searchable Bangla conjuncts (যুক্তবর্ণ) guide.",
+        "Computes official BCC Net WPM and accuracy across 1–15 min tests, generating word-level diff audits, personal-best history via LocalStorage, and printable marksheets.",
+        "Delivers offline-first PWA installability via a network-first Service Worker and zero-asset mechanical keystroke audio synthesized with the Web Audio API."
+      ],
+      githubUrl: "https://github.com/bilash-biswas/typing-speed-test",
+      liveUrl: "https://typingtest-steel.vercel.app"
     }
   ],
   achievements: [

@@ -12,7 +12,8 @@ export default function Projects() {
     corebank: "/corebank_ui.webp",
     walletflow: "/walletflow_ui.webp",
     "collab-editor": "/collab_editor_ui.webp",
-    logicbuild: "/bcsplatform_ui.webp"
+    logicbuild: "/bcsplatform_ui.webp",
+    "bcc-typing-test": "/typingtest_ui.webp"
   };
 
   const containerVariants = {
