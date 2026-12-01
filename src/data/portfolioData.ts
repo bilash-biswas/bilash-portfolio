@@ -17,6 +17,7 @@ export interface ProjectItem {
   tech: string[];
   keyFeats: string[];
   githubUrl?: string;
+  mobileUrl?: string;
   liveUrl?: string;
 }
 
@@ -71,7 +72,7 @@ export const portfolioData: PortfolioData = {
     "DevOps & Cloud Engineer"
   ],
   summary:
-    "Results-driven Full-Stack Software Engineer with a proven track record of architecting distributed backend systems, high-performance offline-first mobile applications, and automated cloud infrastructures. Combines strong analytical foundations in data structures and algorithmic complexity with modern software design patterns (Clean Architecture, MVVM) to build secure, concurrent, and highly scalable production ecosystems.",
+    "Full-Stack Software Engineer experienced in architecting distributed backend services, offline-first mobile applications, and cloud-deployed web platforms. Combines strong foundations in data structures and algorithms with Clean Architecture and MVVM to build secure, concurrent, and scalable software.",
   stats: [
     {
       value: "325+",
@@ -100,11 +101,11 @@ export const portfolioData: PortfolioData = {
     },
     {
       category: "Mobile App Development",
-      skills: ["Flutter (Dart)", "React Native (Expo)", "Kotlin (Jetpack Compose)", "Android Native (Java/XML)"]
+      skills: ["Flutter (Dart, Riverpod)", "React Native (Expo)", "Kotlin (Jetpack Compose)", "Android Native (Java/XML)"]
     },
     {
       category: "Databases & Caching",
-      skills: ["PostgreSQL", "MySQL", "SQLite", "MongoDB", "Firebase", "Redis"]
+      skills: ["PostgreSQL", "MySQL", "SQLite", "MongoDB", "Firebase (Auth, Firestore, Storage)", "Redis", "IndexedDB", "Hive"]
     },
     {
       category: "Architecture & DevOps",
@@ -112,18 +113,52 @@ export const portfolioData: PortfolioData = {
         "Clean Architecture & MVVM",
         "Microservices & Modular Monoliths",
         "AWS (EC2, S3, RDS, Route53)",
-        "Git & GitHub CI/CD",
+        "Vercel",
+        "Git & GitHub Actions CI/CD",
+        "Vitest",
         "Linux Administration",
         "Kubernetes",
         "Docker & Docker Compose",
         "GraphQL",
-        "WebSockets / Daphne Channels",
+        "WebSockets",
         "RabbitMQ",
         "Relational Database Design"
       ]
     }
   ],
   projects: [
+    {
+      id: "medhavi",
+      title: "Medhavi (Cross-Platform Exam Preparation Web & Mobile Platform)",
+      category: "EdTech / Cross-Platform SaaS",
+      description:
+        "Architected and shipped a cross-platform BCS exam preparation ecosystem (Next.js Web SaaS on Vercel + Flutter Android app) serving 3,550+ admin-verified questions from a 5,400+ curated bank.",
+      tech: [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "Flutter",
+        "Dart",
+        "Riverpod",
+        "Firebase",
+        "IndexedDB",
+        "Hive",
+        "KaTeX",
+        "Vitest",
+        "Vercel",
+        "GitHub Actions"
+      ],
+      keyFeats: [
+        "Mixed Bengali/KaTeX rendering (katex & flutter_math_fork), timestamp-anchored timed mock exams with negative marking, daily challenges, and real-time quiz rooms via Firestore onSnapshot.",
+        "Zero-cost Spark-tier architecture using IndexedDB caching (3-day TTL with memory fallback) on web, Hive local persistence with offline Daily Challenge fallback on Android, atomic writeBatch sync, and client-side WebP compression.",
+        "Custom Android MethodChannel in-app OTA APK updater backed by a Next.js version API (/api/app-version) alongside strict adminVerified query filters across all feeds.",
+        "Role-based Firestore & Storage security rules, a GitHub Actions CI pipeline (54 Vitest unit tests across 9 suites, tsc --noEmit, Next.js production builds), and flutter analyze static verification."
+      ],
+      githubUrl: "https://github.com/bilash-biswas/studyhub",
+      mobileUrl: "https://github.com/bilash-biswas/medhavi-mobile",
+      liveUrl: "https://medhavi-nine.vercel.app"
+    },
     {
       id: "corebank",
       title: "CoreBank (Full-Stack Digital Banking Ecosystem)",
@@ -152,21 +187,6 @@ export const portfolioData: PortfolioData = {
         "Integrated WorkManager for automated threshold budget background alert triggers."
       ],
       githubUrl: "https://github.com/bilash-biswas/Expense-and-Budget-Tracker-App-Jetpack-Compose.git",
-      liveUrl: ""
-    },
-    {
-      id: "bcsplatform",
-      title: "BCS Preparation Platform (Enterprise E-Learning Ecosystem)",
-      category: "EdTech / SaaS Platform",
-      description:
-        "Architected an extensive exam SaaS preparation matrix utilizing an ASGI Daphne core backend, Next.js web ecosystem, and Expo mobile client.",
-      tech: ["Django 5.2", "Next.js 15", "React 19", "React Native (Expo SDK 56)", "PostgreSQL", "Redis", "Daphne", "Celery", "Nginx", "Docker Compose", "AWS EC2", "GitHub Actions"],
-      keyFeats: [
-        "Containerized runtime layers orchestrated via Docker Compose for dev/production parity.",
-        "Deployed live on AWS EC2 behind a host Nginx reverse proxy for SSL termination and static routing.",
-        "Automated container volume pruning and live code rollouts via custom GitHub Actions CI/CD workflows."
-      ],
-      githubUrl: "https://github.com/bilash-biswas/bcs-preparation-platform.git",
       liveUrl: ""
     },
     {

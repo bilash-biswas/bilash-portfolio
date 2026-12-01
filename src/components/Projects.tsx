@@ -8,9 +8,9 @@ import { portfolioData, ProjectItem } from "@/data/portfolioData";
 
 export default function Projects() {
   const projectImages: { [key: string]: string } = {
+    medhavi: "/bcsplatform_ui.webp",
     corebank: "/corebank_ui.webp",
     walletflow: "/walletflow_ui.webp",
-    bcsplatform: "/bcsplatform_ui.webp",
     "collab-editor": "/collab_editor_ui.webp",
     logicbuild: "/bcsplatform_ui.webp"
   };
@@ -71,7 +71,7 @@ export default function Projects() {
                     fill
                     className="object-cover object-top group-hover:scale-[1.03] transition-transform duration-500"
                     sizes="(max-w-768px) 100vw, 384px"
-                    priority={project.id === "corebank"}
+                    priority={project.id === "medhavi" || project.id === "corebank"}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
                 </div>
@@ -124,16 +124,27 @@ export default function Projects() {
                   </div>
 
                   {/* CTA Buttons */}
-                  <div className="flex items-center gap-3 border-t border-slate-200/50 dark:border-slate-800/50 pt-4 mt-2">
+                  <div className="flex flex-wrap items-center gap-2.5 border-t border-slate-200/50 dark:border-slate-800/50 pt-4 mt-2">
                     {project.githubUrl && (
                       <a
                         href={project.githubUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="flex-1 px-4 py-2.5 rounded-xl bg-slate-100/80 hover:bg-slate-200/80 dark:bg-slate-800/80 dark:hover:bg-slate-700/80 text-slate-800 dark:text-slate-100 font-bold text-xs flex items-center justify-center gap-1.5 transition-all hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
+                        className="flex-1 min-w-[110px] px-3 py-2.5 rounded-xl bg-slate-100/80 hover:bg-slate-200/80 dark:bg-slate-800/80 dark:hover:bg-slate-700/80 text-slate-800 dark:text-slate-100 font-bold text-xs flex items-center justify-center gap-1.5 transition-all hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
                       >
                         <Github className="w-4 h-4" />
-                        Codebase
+                        {project.mobileUrl ? "Web Repo" : "Codebase"}
+                      </a>
+                    )}
+                    {project.mobileUrl && (
+                      <a
+                        href={project.mobileUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex-1 min-w-[110px] px-3 py-2.5 rounded-xl bg-slate-100/80 hover:bg-slate-200/80 dark:bg-slate-800/80 dark:hover:bg-slate-700/80 text-slate-800 dark:text-slate-100 font-bold text-xs flex items-center justify-center gap-1.5 transition-all hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
+                      >
+                        <Github className="w-4 h-4" />
+                        Mobile Repo
                       </a>
                     )}
                     {project.liveUrl && (
@@ -141,7 +152,7 @@ export default function Projects() {
                         href={project.liveUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="flex-1 px-4 py-2.5 rounded-xl bg-primary hover:bg-blue-700 hover:scale-[1.02] active:scale-[0.98] font-bold text-xs flex items-center justify-center gap-1.5 transition-all text-white shadow-sm shadow-blue-500/10 cursor-pointer"
+                        className="flex-1 min-w-[110px] px-3 py-2.5 rounded-xl bg-primary hover:bg-blue-700 hover:scale-[1.02] active:scale-[0.98] font-bold text-xs flex items-center justify-center gap-1.5 transition-all text-white shadow-sm shadow-blue-500/10 cursor-pointer"
                       >
                         <ExternalLink className="w-4 h-4" />
                         Live Demo
